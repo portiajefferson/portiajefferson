@@ -6,7 +6,7 @@
   <img src="shecyber-banner.png" alt="SheCyberHacks Cyberpunk Banner"/>
 </p>
 
-<h1 align="center">💜⚡ Portia “CyberBombshell” Jefferson ⚡💜</h1>
+<h1 align="center">💜⚡ Portia Jefferson ⚡💜</h1>
 <h3 align="center">AI Security | Cybersecurity | FinTech | Regulated Industries Specialist</h3>
 
 <p align="center">
@@ -35,7 +35,7 @@ I design systems that blend:
 
 ⚡ AI automation • ⚡ Cybersecurity engineering • ⚡ FinTech risk modeling • ⚡ Data governance • ⚡ Enterprise compliance  
 
-—all through a uniquely feminine, cyberpunk, and deeply analytical lens.
+all through a uniquely feminine, cyberpunk, and deeply analytical lens.
 
 ---
 
